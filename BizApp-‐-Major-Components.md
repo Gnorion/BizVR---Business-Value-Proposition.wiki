@@ -14,49 +14,54 @@ A **business application** is software that helps organizations perform specific
 * Implements the core functionality of the application (e.g., pricing rules, approval workflows).
 
 
-### 3. **Data Access Layer**
+### 3. **Business Rules Layer**
+
+* Contains the rules and workflows that govern how data is processed.
+* Implements the core functionality of the application (e.g., pricing rules, approval workflows).
+
+### 4. **Data Access Layer**
 
 * Manages communication between the application and the database.
 * Ensures secure and efficient retrieval, update, and storage of data.
 
 
-### 4. **Database**
+### 5. **Database**
 
 * Stores all application data such as user profiles, transactions, products, logs.
 * Can be relational (SQL) or non-relational (NoSQL) depending on use case.
 
 
-### 5. **Integration Interfaces / APIs**
+### 6. **Integration Interfaces / APIs**
 
 * Enable interaction with other systems (e.g., payment gateways, CRMs, ERPs).
 * Support data exchange and process automation across platforms.
 
 
-### 6. **Security Module**
+### 7. **Security Module**
 
 * Handles authentication, authorization, data encryption, and audit trails.
 * Ensures data privacy and compliance (e.g., GDPR, HIPAA).
 
 
-### 7. **Reporting & Analytics**
+### 8. **Reporting & Analytics**
 
 * Provides business insights via dashboards, visualizations, or scheduled reports.
 * Supports decision-making and performance tracking.
 
 
-### 8. **Workflow / Process Management**
+### 9. **Workflow / Process Management**
 
 * Defines and automates business processes (e.g., order fulfillment, employee onboarding).
 * Often includes task tracking and notifications.
 
 
-### 9. **Configuration and Administration Tools**
+### 10. **Configuration and Administration Tools**
 
 * Allow admins to manage users, roles, system settings, and customizations.
 * Enables tuning the app without coding.
 
 
-### 10. **Communication Module (optional)**
+### 11. **Communication Module (optional)**
 
 * For apps with messaging, notifications, or email/sms integrations.
 * May include chat, alerts, or automated messages.
