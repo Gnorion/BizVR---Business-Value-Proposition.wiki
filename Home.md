@@ -13,3 +13,5 @@ Components can be connected when the output of one component matches the input t
 The primary component is the decision table where one or more rules transform some set of inputs to another set of outputs
 
 Here are some of the [types of table](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)
+
+Need to add a diagram showing the structure of this wiki
