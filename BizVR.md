@@ -1,7 +1,7 @@
 Welcome to the BizVR---Business-Value-Proposition wiki!
 
 This wiki will address the entire array of development features that are provided by bizVR using the
-[ **Universal Table Paradigm** (UTP)](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)
+[ **Universal Table Paradigm** (UTP)](https://github.com/Gnorion/BizVR---Business-Value-Proposition/wiki/Universal-Table-Paradigm-(UTP))
 
 The basic idea is that everything is represented as a structured table.
 
