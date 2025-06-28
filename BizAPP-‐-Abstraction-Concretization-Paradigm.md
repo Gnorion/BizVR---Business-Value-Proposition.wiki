@@ -1,5 +1,7 @@
 <html>
 <body>
+
+BizAPP leverages the concept of Abstraction/Concretization 
 <!--StartFragment--><html><head></head><body><p><strong>Abstraction</strong> and <strong>concretization</strong> are complementary concepts often used in computing, systems design, programming, and even business modeling.</p>
 <hr>
 <h3>🔹 <strong>Abstraction</strong></h3>
