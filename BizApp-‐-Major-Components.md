@@ -1,3 +1,12 @@
+BizAPP is a business application—primarily, but not exclusively—designed to operate in a cloud environment. It is a self-contained platform that enables users to build, deploy, run, and maintain applications entirely within the cloud infrastructure.
+
+ Key Characteristics:
+* Cloud-Native: Optimized for cloud deployment and scalability.
+* Self-Contained: Includes all necessary components (e.g., UI, logic, database, APIs) in one integrated platform.
+* Flexible: Supports both business and non-business use cases.
+* End-to-End Lifecycle Support: From development to operations, BizAPP handles the full application lifecycle.
+
+
 A **business application** is software that helps organizations perform specific business functions more efficiently. Major components of a business application typically include the following:
 
 
