@@ -20,9 +20,7 @@
 </ul>
 </li>
 </ul>
-<blockquote>
-<p>Think of abstraction as <strong>zooming out</strong> to get a big-picture view.</p>
-</blockquote>
+
 <hr>
 <h3>🔹 <strong>Concretization</strong></h3>
 <p><strong>Definition</strong>: The process of <strong>adding detail</strong> or making something <strong>more specific or tangible</strong>.</p>
@@ -42,9 +40,7 @@
 </ul>
 </li>
 </ul>
-<blockquote>
-<p>Think of concretization as <strong>zooming in</strong> to add specificity and actionability.</p>
-</blockquote>
+
 <hr>
 <h3>🔁 How They Work Together</h3>
 
