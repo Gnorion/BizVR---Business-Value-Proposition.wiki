@@ -3,13 +3,10 @@
 <!--StartFragment--><html><head></head><body><p>A <strong>decision table</strong> is a structured way to represent complex business rules or decision logic using a tabular format. It helps in clearly defining <strong>what action to take</strong> based on <strong>different combinations of conditions</strong>.</p>
 <hr>
 <h3> Structure of a Decision Table</h3>
-<p>A decision table typically has four main parts:</p>
+<p>A decision table typically has main parts: ????</p>
 
-Conditions | Rule 1 | Rule 2 | Rule 3 | Rule 4
--- | -- | -- | -- | --
-Age > 18 | Yes | Yes | No | No
-Has ID? | Yes | No | Yes | No
-Action | Allow | Deny | Deny | Deny
+provide an example
+
 
 
 <hr>
