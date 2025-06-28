@@ -16,8 +16,8 @@ A **business application** is software that helps organizations perform specific
 
 ### 3. **Business Rules Layer**
 
-* Contains the rules and workflows that govern how data is processed.
-* Implements the core functionality of the application (e.g., pricing rules, approval workflows).
+* Business rules are specific guidelines, conditions, or constraints that define or restrict how a business operates. 
+* They describe what must or must not be done in a given situation, ensuring that business processes are consistent, accurate, and compliant with policies, laws, or strategic goals.
 
 ### 4. **Data Access Layer**
 
