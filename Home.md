@@ -1,6 +1,6 @@
 Welcome to the BizVR---Business-Value-Proposition wiki!
 
-This wiki will address the entire array of development features that are provided by bizVR using the universal table paradigm.
+This wiki will address the entire array of development features that are provided by bizVR using the **Universal Table Paradigm** (UTP).
 
 The basic idea is that everything is represented as a structured table.
 
