@@ -7,3 +7,5 @@ Depending on the type of table different system components can be generated for 
 Every component is of the form outputs=function(inputs)
 
 The primary component is the decision table where one or more rules transform some set of inputs to another set of outputs
+
+[Types of Table](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)
