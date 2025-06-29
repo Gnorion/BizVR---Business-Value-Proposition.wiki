@@ -1,3 +1,4 @@
+decision tables are just one of many UTP elements
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><p>A <strong>decision table</strong> is a structured way to represent complex business rules or decision logic using a tabular format. It helps in clearly defining <strong>what action to take</strong> based on <strong>different combinations of conditions</strong>.</p>
