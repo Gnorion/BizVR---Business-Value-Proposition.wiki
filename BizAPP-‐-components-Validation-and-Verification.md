@@ -30,7 +30,7 @@ Examples | Code review, unit testing, integration testing | UAT (User Acceptance
 <h3>2. <strong>Business Logic Layer</strong></h3>
 <ul>
 <li>
-<p><strong>Verification</strong>: Logic matches defined rules and workflows (e.g., tax is correctly calculated).</p>
+<p><strong>Verification</strong>: Logic matches defined rules and workflows (e.g., tax is correctly calculated). Logic is complete, consistent and contains no redundancies</p>
 </li>
 <li>
 <p><strong>Validation</strong>: Logic supports real-world use cases accurately (e.g., discounts apply as expected).</p>
