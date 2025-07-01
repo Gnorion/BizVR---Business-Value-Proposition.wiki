@@ -19,7 +19,7 @@ Security & Compliance | Includes security patches, authentication, encryption, e
 
 
 
-This wiki will address the entire array of development features that are provided by bizVR using the
+This wiki will address the entire array of development features that are provided by Gnorion App Platform using the
 [ **Universal Table Paradigm** (UTP)](https://github.com/Gnorion/BizVR---Business-Value-Proposition/wiki/Universal-Table-Paradigm-(UTP))
 
 The basic idea is that everything is represented as a structured table.
