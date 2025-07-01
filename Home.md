@@ -15,17 +15,6 @@ Monitoring & Logging | Built-in tools for tracking app health and performance.
 Security & Compliance | Includes security patches, authentication, encryption, etc.
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Feature / Model | Traditional Hosting | IaaS (VMs) | Kubernetes | Cloud App Platform
--- | -- | -- | -- | --
-Setup Complexity | Low | Medium | High | Low
-Scalability | Manual | Semi-auto | Auto | Fully automatic
-Control | Full | High | High | Medium
-Cost Efficiency | Low | Medium | High (with scale) | High (for small/medium apps)
-Best For | Simple legacy apps | Custom setups | Modern microservices | Rapid dev, MVPs, APIs
-
 
 
 Feature / Model | Traditional Hosting | IaaS (VMs) | Kubernetes | Cloud App Platform
