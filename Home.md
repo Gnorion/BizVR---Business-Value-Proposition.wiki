@@ -27,9 +27,7 @@ Cost Efficiency | Low | Medium | High (with scale) | High (for small/medium apps
 Best For | Simple legacy apps | Custom setups | Modern microservices | Rapid dev, MVPs, APIs
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
+
 Feature / Model | Traditional Hosting | IaaS (VMs) | Kubernetes | Cloud App Platform
 -- | -- | -- | -- | --
 Setup Complexity | Low | Medium | High | Low
@@ -38,9 +36,6 @@ Control | Full | High | High | Medium
 Cost Efficiency | Low | Medium | High (with scale) | High (for small/medium apps)
 Best For | Simple legacy apps | Custom setups | Modern microservices | Rapid dev, MVPs, APIs
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 
 This wiki will address the entire array of development features that are provided by Gnorion App Platform using the
