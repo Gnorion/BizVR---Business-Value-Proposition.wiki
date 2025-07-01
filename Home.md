@@ -4,10 +4,7 @@ A Cloud App Platform (short for Cloud Application Platform) is a cloud-based env
 
 A Cloud App Platform is a developer-friendly environment that simplifies application development and operations by handling much of the backend complexity—letting teams move faster and focus on delivering features.
 
-<html>
-<body>
-<!--StartFragment--><h3 data-start="286" data-end="340"><strong data-start="292" data-end="340">Key Characteristics of a Cloud App Platform:</strong></h3>
-<div class="_tableContainer_80l1q_1"><div tabindex="-1" class="_tableWrapper_80l1q_14 group flex w-fit flex-col-reverse">
+
 Feature | Description
 -- | --
 Abstracts infrastructure | Developers focus on code; the platform handles servers, networking, and scaling.
@@ -17,9 +14,7 @@ DevOps integration | Offers CI/CD, versioning, and deployment tools.
 Monitoring & Logging | Built-in tools for tracking app health and performance.
 Security & Compliance | Includes security patches, authentication, encryption, etc.
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+
 
 
 
