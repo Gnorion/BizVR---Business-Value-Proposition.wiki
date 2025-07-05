@@ -82,3 +82,15 @@ PROVIDE A CLEAR DIFFERENTIATION OF DIFFERENT TABLE TYPES !!~!
 * May include chat, alerts, or automated messages.
 
 
+ASSET TYPES 
+--------------
+
+what kind of products can BizAPP build
+1. application
+2. library
+3. module
+4. components ???
+5. function ????
+
+
+
