@@ -93,4 +93,7 @@ what kind of products can BizAPP build
 5. function ????
 
 
+f:x -> y
+
+
 
