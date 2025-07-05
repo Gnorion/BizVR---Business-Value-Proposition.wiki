@@ -11,6 +11,11 @@ BizAPP is a business application platform designed to operate in a cloud environ
 A **business application** is software that helps organizations perform specific business functions more efficiently. Major components of a business application typically include the following:
 
 
+
+
+PROVIDE A CLEAR DIFFERENTIATION OF DIFFERENT TABLE TYPES !!~!
+
+
 ### 1. **User Interface (UI)**
 
 * The front-end users interact with.
