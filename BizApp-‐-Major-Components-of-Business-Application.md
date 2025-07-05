@@ -86,7 +86,7 @@ ASSET TYPES
 --------------
 
 what kind of products can BizAPP build
-1. application
+1. application (UI or non UI (offline ort API))
 2. library
 3. module
 4. components ???
