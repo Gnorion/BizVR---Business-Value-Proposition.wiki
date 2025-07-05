@@ -29,7 +29,7 @@ PROVIDE A CLEAR DIFFERENTIATION OF DIFFERENT TABLE TYPES !!~!
 * Implements the core functionality of the application (e.g., pricing rules, approval workflows).
 
 
-### 3. **Business Rules Layer**
+### 3. **Business Rules Layer**  (both CA and ECA rules)
 
 * Business rules are specific guidelines, conditions, or constraints that define or restrict how a business operates. 
 * They describe what must or must not be done in a given situation, ensuring that business processes are consistent, accurate, and compliant with policies, laws, or strategic goals.
