@@ -43,3 +43,18 @@ The primary component is the decision table where one or more rules transform so
 Here are some of the [types of table](https://github.com/Gnorion/BizVR/wiki/Different-Types-of-Decision-Tables)
 
 Need to add a diagram showing the structure of this wiki
+
+NOTES:
+
+One marketing strategy would be "bring us all your diverse and inconsistent models and we will import them all and cross check for errors". "You don't have to switch to BVR (unless you want to). You can keeps using all your existing tools"
+ 
+And its not limited to just those eight standard tools - there are many many more non-standard tools that ai agents might be able to import into BVR. Coding those by hand would  not be cost effective - but if AI can do it then we can potentially import any kind of niche model.
+ 
+UTP then really does become the UNIVERSAL model - the superclass of all other modeling notations.
+ 
+Bringing code into BVR - like that PROXMOX example - would enable obscure impenetrable shell code to be made transparent to the business folks.
+ 
+And with our technique of having an implementation column AND a description column we can preserve the impenetrable code along with a meaningful description of it - so both the programmers and the business folks are kept happy.
+ 
+With this approach (of importing other models and checking them) it becomes less critical to have our own execution engine right away. They can continue to use their existing execution engines. But of course if we can also execute those imported models that would be even better.
+ 
